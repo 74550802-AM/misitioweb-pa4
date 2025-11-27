@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #059fff, #ffffff);
+}
+
+
+.banner {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    animation: cambiarFondo 12s infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+.titulo-animado {
+    color: rgb(0, 0, 0);
+    font-size: 2.2em;
+    animation: aparecer 2s ease-in-out infinite alternate;
+}
+
+@keyframes aparecer {
+    from { opacity: 0.5; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(2); }
+}
+
+
+.contenedor {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.columna {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+    min-width: 280px;
+    box-shadow: 0 0 10px #0003;
+}
+
+.img-responsive {
+    width: 100%;
+    border-radius: 8px;
+}
+
+
+form input, form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+form button {
+    background: #0078ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0058c7;
+}
+
+
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.iconos img {
+    width: 40px;
+    margin: 0 10px;
+    filter: invert(1);
+}
